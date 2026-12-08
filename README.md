@@ -1,6 +1,6 @@
 # 12-1-Stack-
 
-<img src="./images/7fa2cc0e-5ac8-4056-85df-3818b5279e30.png" width="500">
+<img src="./Images/7fa2cc0e-5ac8-4056-85df-3818b5279e30.png" width="500">
 
 # ¾ð¹Ú½Ì(Unboxing)
 
